@@ -16,12 +16,12 @@ license = "Apache-2.0"
 [tool.poetry.dependencies]
 python = "^3.13"
 numpy = "2.2.2"
-langchain = "0.3.27"
+langchain = "0.3.28"
 langchain-core = "0.3.80"
 langchain-aws = "0.2.31"
 pydantic = "2.11.0"
-requests="2.32.4"
-urllib3="2.6.1"
+requests="2.33.0"
+urllib3="2.7.0"
 
 [build-system]
 requires = [ "poetry-core>=1.9.0" ]
