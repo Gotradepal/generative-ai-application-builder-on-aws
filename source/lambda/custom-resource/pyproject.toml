@@ -27,7 +27,7 @@ pytest-cov = "6.0.0"
 pytest-env = "1.1.5"
 PyYAML = "6.0.2"
 setuptools = "80.8.0"
-pyjwt = "^2.10.1"
+pyjwt = "^2.13.0"
 urllib3="2.6.1"
 boto3-layer =  { path = "../layers/aws_boto3/", develop = true }
 custom_boto3_init = { path = "../layers/custom_boto3_init", develop = true }
